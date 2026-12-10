@@ -7,8 +7,7 @@
   "ioValues": [
     {
       "name": "Input",
-      "ioValue": 10,
-      "currentEquation": "Jayden"
+      "ioValue": 135
     },
     {
       "name": "Name",
@@ -32,8 +31,8 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.6218,
-      "y": 0.217,
+      "x": 0.446,
+      "y": 0.1936,
       "uniqueID": "id-298",
       "ioValues": [
         {
@@ -42,14 +41,14 @@
         },
         {
           "name": "height",
-          "ioValue": 6
+          "ioValue": 4
         }
       ]
     },
     {
       "atomType": "Export",
-      "x": 0.7221,
-      "y": 0.7149,
+      "x": 0.8671,
+      "y": 0.7617,
       "uniqueID": "id-380",
       "ioValues": [
         {
@@ -88,7 +87,7 @@
       "ioValues": [
         {
           "name": "x length",
-          "ioValue": 10
+          "ioValue": 135
         },
         {
           "name": "y length",
@@ -128,7 +127,7 @@
       "ioValues": [
         {
           "name": "x length",
-          "ioValue": 20
+          "ioValue": 145
         },
         {
           "name": "y length",
@@ -138,8 +137,8 @@
     },
     {
       "atomType": "Difference",
-      "x": 0.4171,
-      "y": 0.2436,
+      "x": 0.337,
+      "y": 0.2298,
       "uniqueID": "id-395",
       "ioValues": [
         {
@@ -164,7 +163,7 @@
         },
         {
           "name": "xDist",
-          "ioValue": -5
+          "ioValue": -67.5
         },
         {
           "name": "yDist",
@@ -188,7 +187,7 @@
         },
         {
           "name": "xDist",
-          "ioValue": -5
+          "ioValue": -67.5
         },
         {
           "name": "yDist",
@@ -238,8 +237,8 @@
     },
     {
       "atomType": "Difference",
-      "x": 0.4777,
-      "y": 0.7638,
+      "x": 0.4931,
+      "y": 0.7043,
       "uniqueID": "id-400",
       "ioValues": [
         {
@@ -337,7 +336,7 @@
       "ioValues": [
         {
           "name": "x",
-          "ioValue": 10
+          "ioValue": 135
         },
         {
           "name": "y",
@@ -355,7 +354,7 @@
       "ioValues": [
         {
           "name": "x",
-          "ioValue": 10
+          "ioValue": 135
         },
         {
           "name": "y",
@@ -382,8 +381,8 @@
     },
     {
       "atomType": "Fusion",
-      "x": 0.538,
-      "y": 0.3074,
+      "x": 0.7144,
+      "y": 0.3043,
       "uniqueID": "id-409",
       "ioValues": [
         {
@@ -392,10 +391,6 @@
         },
         {
           "name": "Shape2",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "Shape3",
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ],
@@ -887,18 +882,53 @@
       "name": "Name",
       "type": "string",
       "options": []
+    },
+    {
+      "atomType": "Assembly",
+      "x": 0.4288,
+      "y": 0.4596,
+      "uniqueID": "id-568",
+      "ioValues": [
+        {
+          "name": "makeDisjoint",
+          "ioValue": true
+        },
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "Extrude",
+      "x": 0.554,
+      "y": 0.5128,
+      "uniqueID": "id-574",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "height",
+          "ioValue": 5
+        }
+      ]
     }
   ],
   "allConnectors": [
     {
-      "ap2Name": "number or geometry",
+      "ap2Name": "Shape 1",
       "ap1ID": "id-298",
-      "ap2ID": "id-1"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-298",
-      "ap2ID": "id-380"
+      "ap2ID": "id-409"
     },
     {
       "ap2Name": "remove",
@@ -921,14 +951,14 @@
       "ap2ID": "id-395"
     },
     {
-      "ap2Name": "Shape 1",
+      "ap2Name": "geometry",
       "ap1ID": "id-395",
-      "ap2ID": "id-409"
+      "ap2ID": "id-298"
     },
     {
-      "ap2Name": "Shape2",
+      "ap2Name": "Shape 1",
       "ap1ID": "id-396",
-      "ap2ID": "id-409"
+      "ap2ID": "id-568"
     },
     {
       "ap2Name": "retain",
@@ -946,9 +976,9 @@
       "ap2ID": "id-400"
     },
     {
-      "ap2Name": "Shape3",
+      "ap2Name": "Shape2",
       "ap1ID": "id-400",
-      "ap2ID": "id-409"
+      "ap2ID": "id-568"
     },
     {
       "ap2Name": "retain",
@@ -1011,9 +1041,14 @@
       "ap2ID": "id-397"
     },
     {
+      "ap2Name": "number or geometry",
+      "ap1ID": "id-409",
+      "ap2ID": "id-1"
+    },
+    {
       "ap2Name": "geometry",
       "ap1ID": "id-409",
-      "ap2ID": "id-298"
+      "ap2ID": "id-380"
     },
     {
       "ap2Name": "remove",
@@ -1024,6 +1059,16 @@
       "ap2Name": "Text",
       "ap1ID": "id-565",
       "ap2ID": "id-393"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-568",
+      "ap2ID": "id-574"
+    },
+    {
+      "ap2Name": "Shape2",
+      "ap1ID": "id-574",
+      "ap2ID": "id-409"
     }
   ],
   "unitsKey": "MM",
