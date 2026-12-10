@@ -70,14 +70,14 @@
         },
         {
           "name": "Part Name",
-          "ioValue": "XmasArlen",
-          "currentEquation": "XmasArlen"
+          "ioValue": "XmasJayden",
+          "currentEquation": "XmasJayden"
         }
       ],
       "type": null,
       "resolution": 96,
       "importIndex": 0,
-      "partName": "XmasArlen"
+      "partName": "XmasJayden"
     },
     {
       "atomType": "Rectangle",
