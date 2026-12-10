@@ -7,6 +7,7 @@
 ## Inputs
 
 - **Input** (number)
+- **Name** (string)
 
 
 
